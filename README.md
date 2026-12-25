@@ -1,5 +1,5 @@
 # Hi there, I'm Caio Cascaes! 👋  
-[![trophy](https://github-profile-trophy.vercel.app/?username=deafjava)](https://github.com/ryo-ma/github-profile-trophy)
+[![GitHub Streak](https://streak-stats.demolab.com/?user=deafjava)](https://git.io/streak-stats)
 ## 🏗️ Foundational Software Engineer  
 
 I am a **Foundational Software Engineer**, capable of taking an idea from **zero to full-scale production**—designing, building, and optimizing the entire software stack for startups and enterprise systems. My expertise spans **functional programming**, **distributed systems**, and **scalable architectures**, with **Clojure** as my preferred language.  
