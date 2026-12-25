@@ -14,3 +14,4 @@ I focus on **greenfield development**, laying the groundwork for robust, maintai
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=deafjava)](https://git.io/streak-stats)
 
+![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=deafjava&theme=dracula)
